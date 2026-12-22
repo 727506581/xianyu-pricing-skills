@@ -1,0 +1,7 @@
+interface:
+  display_name: "闲鱼定价经营"
+  short_description: "闲鱼电动工具查询、定价、对标、诊断一体化助手"
+  default_prompt: "使用 $xianyu-pricing 帮我完成闲鱼产品的查询、定价或比价。"
+
+policy:
+  allow_implicit_invocation: true
